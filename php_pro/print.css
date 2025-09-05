@@ -1,0 +1,172 @@
+@media print{
+
+  @font-face {
+    font-family:'JameelKhushkhatiRegular';
+    src: url('../fonts/a.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  .urdu{
+    font-family: 'JameelKhushkhatiRegular';
+    font-size:25px;
+  }
+  .date1{
+    display: none;
+  }
+  .hidesate{
+    display: none;
+  }
+  .hidere{
+    display: none;
+  }
+  .pbtn{
+    display:none;
+  }
+  .page{
+    margin-top: 0mm;
+    margin-bottom:0mm;
+    margin-left: 4mm;
+    margin-right: 15mm;
+  }
+  thead {display: table-header-group;margin:0px;}
+  tfoot {display: table-footer-group;}
+  body {margin:0;}
+  .wrapper {
+-webkit-column-count: 4;
+column-count: 4;
+column-gap: 0;
+width: 100vw;
+}
+
+.wrapper div {
+display: inline-block;
+width: 100%;
+vertical-align: top;
+padding:3px;
+}
+
+
+
+}
+@font-face {
+  font-family:'JameelKhushkhatiRegular';
+  src: url('../fonts/a.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+body{
+  /* background-color:#585858; */
+}
+.urdu{
+  font-family: 'JameelKhushkhatiRegular';
+  font-size:25px;
+}
+
+.page-header, .page-header-space {
+  height: 100px;
+}
+
+.page-footer, .page-footer-space {
+  height: 50px;
+
+}
+
+.page-footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  border-top: 1px solid black; /* for demo */
+
+}
+
+.page-header {
+  position: fixed;
+  top: 0mm;
+  width: 100%;
+  border-bottom: 1px solid black; /* for demo */
+
+}
+
+.page {
+  page-break-after: always;
+}
+
+@page {
+  margin: 20mm
+}
+/* .page {
+  background: white;
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 0.5cm;
+  box-shadow: 0 0 0.5cm rgba(0,0,0,0.5);
+} */
+/* .page[size="A4"] {
+  width: 21cm;
+  height: 29.7cm;
+} */
+#customers {
+  border-collapse: collapse;
+  width: 100%;
+
+}
+
+#customers td, #customers th {
+  border: 1px solid ;
+  /* border-radius:15px; */
+  text-align: center;
+
+}
+
+#customers tr:nth-child(even){
+
+  background-color: #f2f2f2;
+}
+#customers tr{
+  padding-top: 1px;
+
+  padding-bottom: 1px;
+
+}
+
+
+#customers tr:hover {background-color: #ddd;}
+
+#customers th{
+  padding-top: 1px;
+  padding-bottom: 1px;
+  text-align: center;
+  /* background-color:rgba(21, 66, 112, 0.97);
+  color: white; */
+
+}
+.purchi_bill{
+  background: white;
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 0.5cm;
+  box-shadow: 0 0 0.5cm rgba(0,0,0,0.5);
+
+}
+.purchi_bill[size="A4"] {
+  width: 175px;
+  max-width: 155px;
+}
+.card{
+  position: relative;
+}
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul li {
+
+  margin-top: -1px; /* Prevent double borders */
+  background-color: #f6f6f6;
+
+}
+p{
+  padding: 0px;
+}

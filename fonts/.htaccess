@@ -1,0 +1,54 @@
+RewriteEngine on
+
+RewriteRule ^about.us  about-us.php [NC,L]
+RewriteRule ^contact  contact.php [NC,L]
+RewriteRule ^elements  elements.php [NC,L]
+RewriteRule ^about  about-us.php [NC,L]
+RewriteRule ^index  index.php [NC,L]
+RewriteRule ^dashboard0 dashboard0.php [NC,L]
+RewriteRule ^dashboard1 dashboard1.php [NC,L]
+
+RewriteRule ^dashboard2 dashboard2.php [NC,L]
+RewriteRule ^dashboard3 dashboard3.php [NC,L]
+RewriteRule ^dashboard4 dashboard4.php [NC,L]
+RewriteRule ^dashboard5 dashboard5.php [NC,L]
+RewriteRule ^dashboard6 dashboard6.php [NC,L]
+RewriteRule ^dashboard7 dashboard7.php [NC,L]
+RewriteRule ^dashboard8 dashboard8.php [NC,L]
+RewriteRule ^dashboard9 dashboard9.php [NC,L]
+RewriteRule ^dashboard10 dashboard10.php [NC,L]
+
+
+RewriteRule ^sale1 sale1.php [NC,L]
+RewriteRule ^sale2 sale2.php [NC,L]
+RewriteRule ^sale3 sale3.php [NC,L]
+RewriteRule ^sale4 sale4.php [NC,L]
+
+RewriteRule ^cash1 cash1.php [NC,L]
+RewriteRule ^cash2 cash2.php [NC,L]
+RewriteRule ^cash3 cash3.php [NC,L]
+RewriteRule ^cash4 cash4.php [NC,L]
+RewriteRule ^sale_bill_print sale_bill_print.php [NC,L]
+RewriteRule ^sale_mall sale_mall.php [NC,L]
+RewriteRule ^sale_daily sale_daily.php [NC,L]
+RewriteRule ^sale_stock_sheet sale_stock_sheet.php [NC,L]
+RewriteRule ^sale_agrai_report sale_agrai_report.php [NC,L]
+RewriteRule ^sale_purchase_bill sale_purchase_bill.php [NC,L]
+RewriteRule ^sale_pur_bill sale_pur_bill.php [NC,L]
+RewriteRule ^sale_part_leadger sale_part_leadger.php [NC,L]
+RewriteRule ^sale_agrai_sheet sale_agrai_sheet.php [NC,L]
+RewriteRule ^sale_balance_sheet sale_balance_sheet.php [NC,L]
+RewriteRule ^sale_profit&loss sale_profit&loss.php [NC,L]
+
+
+RewriteRule ^crm crm.php [NC,L]
+RewriteRule ^log-out log-out.php [NC,L]
+
+
+
+
+RewriteRule ^model_box  model_box.php [NC,L]
+RewriteRule ^login  login.php [NC,L]
+RewriteRule ^responsive-table  responsive-table.php [NC,L]
+RewriteRule ^single-listings single-listings.php [NC,L]
+RewriteRule ^single-blog  single-blog.php [NC,L]

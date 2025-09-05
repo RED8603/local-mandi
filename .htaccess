@@ -1,0 +1,135 @@
+
+
+
+
+RewriteEngine on
+
+
+
+RewriteRule ^product  product.php [NC,L]
+RewriteRule ^viewcus  viewcus.php [NC,L]
+RewriteRule ^viewallbill  viewallbill.php [NC,L]
+RewriteRule ^updatecus  updatecus.php [NC,L]
+
+
+
+
+
+RewriteRule ^contractor  contractor.php [NC,L]
+RewriteRule ^jinsdet  jinsdet.php [NC,L]
+
+
+RewriteRule ^sale-part  sale-part.php [NC,L]
+
+RewriteRule ^marft  marft.php [NC,L]
+
+RewriteRule ^index  index.php [NC,L]
+
+RewriteRule ^stock-in stock-in.php [NC,L]
+
+RewriteRule ^cash cash.php [NC,L]
+
+RewriteRule ^allbill allbill.php [NC,L]
+RewriteRule ^c2 c2.php [NC,L]
+
+
+
+
+
+RewriteRule ^dailybook dailybook.php [NC,L]
+
+RewriteRule ^viewmall viewmall.php [NC,L]
+
+RewriteRule ^login login.php [NC,L]
+
+RewriteRule ^logout logout.php [NC,L]
+
+RewriteRule ^salemall salemall.php [NC,L]
+
+RewriteRule ^check-slip check-slip.php [NC,L]
+
+RewriteRule ^purchibill purchibill.php [NC,L]
+
+RewriteRule ^party party.php [NC,L]
+
+RewriteRule ^reciv reciv.php [NC,L]
+
+RewriteRule ^typeuser typeuser.php [NC,L]
+
+
+
+
+RewriteRule ^cradit cradit.php [NC,L]
+
+RewriteRule ^bank bank.php [NC,L]
+
+RewriteRule ^debit debit.php [NC,L]
+
+RewriteRule ^malsale malsale.php [NC,L]
+RewriteRule ^c-bil c-bil.php [NC,L]
+
+
+
+
+RewriteRule ^jinsdetails jinsdetails.php [NC,L]
+
+RewriteRule ^roomwise roomwise.php [NC,L]
+
+RewriteRule ^cashb cashb.php [NC,L]
+
+RewriteRule ^exp exp.php [NC,L]
+
+RewriteRule ^sale_bill_print sale_bill_print.php [NC,L]
+
+RewriteRule ^sale_mall sale_mall.php [NC,L]
+
+RewriteRule ^sale_daily sale_daily.php [NC,L]
+
+RewriteRule ^sale_stock_sheet sale_stock_sheet.php [NC,L]
+
+RewriteRule ^sale_agrai_report sale_agrai_report.php [NC,L]
+
+RewriteRule ^sale_purchase_bill sale_purchase_bill.php [NC,L]
+
+RewriteRule ^sale_pur_bill sale_pur_bill.php [NC,L]
+
+RewriteRule ^sale_part_leadger sale_part_leadger.php [NC,L]
+
+RewriteRule ^sale_agrai_sheet sale_agrai_sheet.php [NC,L]
+
+RewriteRule ^sale_balance_sheet sale_balance_sheet.php [NC,L]
+
+RewriteRule ^ladanout ladanout.php [NC,L]
+
+
+
+RewriteRule ^pmall  pmall.php[NC,L]
+
+
+RewriteRule ^crm crm.php [NC,L]
+
+RewriteRule ^log-out log-out.php [NC,L]
+
+
+
+
+
+
+
+
+
+RewriteRule ^agrai  agrai.php [NC,L]
+RewriteRule ^bal  bal.php [NC,L]
+RewriteRule ^agsheet  agsheet.php [NC,L]
+RewriteRule ^jinsmallreport  jinsmallreport.php [NC,L]
+
+
+
+
+RewriteRule ^login  login.php [NC,L]
+
+RewriteRule ^ladansale  ladansale.php [NC,L]
+
+RewriteRule ^createsalebil createsalebil.php [NC,L]
+RewriteRule ^2createbill 2createbill.php [NC,L]
+
